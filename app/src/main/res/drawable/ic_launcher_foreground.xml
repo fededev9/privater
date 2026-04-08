@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Profilo uccello stilizzato (silhouette netta, zona sicura adaptive icon ~66dp) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,52C26,32 44,16 64,20C76,22 86,32 90,44L102,36L94,52C98,58 98,68 92,76C82,90 62,94 42,88C26,84 14,68 18,48C20,38 28,30 38,26C32,34 28,42 26,52Z" />
+    <path
+        android:fillColor="#0F1419"
+        android:pathData="M44,36m-4.5,0a4.5,4.5,0,1,1,9,0a4.5,4.5,0,1,1,-9,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,44L98,54L76,64L80,54Z" />
+</vector>

@@ -1,0 +1,17 @@
+# Documentazione: README.md nella root del repo.
+# Rinomina in wireguard.embedded.conf (ignorato da git) oppure imposta:
+#   - variabile d'ambiente WIREGUARD_EMBEDDED_CONFIG_FILE=/percorso/file.conf
+#   - oppure WIREGUARD_EMBEDDED_CONFIG con il testo inline (CI)
+#   - oppure chiave wireguard.embedded.config in local.properties (path al file)
+#
+# Il contenuto viene copiato in assets/wireguard_embedded.conf a ogni build.
+
+[Interface]
+PrivateKey = YOUR_PRIVATE_KEY
+Address = 10.0.0.2/32
+DNS = 1.1.1.1
+
+[Peer]
+PublicKey = SERVER_PUBLIC_KEY
+Endpoint = swiss.example.com:51820
+AllowedIPs = 0.0.0.0/0, ::/0

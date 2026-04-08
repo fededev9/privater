@@ -1,0 +1,9 @@
+NitterDroid — allineamento periodico con zedeus/nitter
+=====================================================
+
+Ogni 30 giorni (o dopo rotture API):
+1. Confronta src/api.nim, src/consts.nim, src/apiutils.nim, src/experimental/parser/session.nim
+2. Aggiorna dev.privater.nitterdroid.core.http.GraphConstants e GraphqlEndpoints se cambiano hash GraphQL
+3. Aggiorna PINNED_COMMIT in NitterUpstreamRef.kt quando fissi una revisione
+
+Non loggare mai sessioni JSONL o token con enableDebug.

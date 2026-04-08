@@ -1,0 +1,15 @@
+# Copia come `local.properties` (file ignorato da git) e personalizza.
+# Android Studio aggiunge sdk.dir: puoi aggiungere in coda la riga sotto.
+
+# --- Telefono fisico + verification-server sul PC (stessa Wi‑Fi) ---
+# Sostituisci 192.168.x.x con l'IPv4 del PC (Windows: ipconfig → Scheda Wi‑Fi → IPv4).
+# Porta default del server: 8787 (set PORT= nel verification-server se diversa).
+# Firewall Windows: consenti connessioni in ingresso sulla porta usata dal server.
+# VERIFICATION_MAILBOX_API_BASE=http://192.168.1.42:8787
+
+# --- Produzione / CI ---
+# Stesso nome chiave in variabile d'ambiente Gradle (vedi README.md).
+# VERIFICATION_MAILBOX_API_BASE=https://api.example.com
+
+# Config WireGuard (wg-quick) da incorporare nell'APK — vedi wireguard.embedded.conf.example e README.md
+# wireguard.embedded.config=C\:\\percorso\\swiss.conf

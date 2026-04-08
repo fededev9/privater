@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      URL HTTPS del verification-server in produzione (F-Droid: niente dipendenze Google).
+      Sostituisci con il dominio reale prima della pubblicazione; stesso backend di verification-server/.
+      Override build: VERIFICATION_MAILBOX_API_BASE in gradle.properties / CI (vedi README.md).
+    -->
+    <string name="default_verification_mailbox_api_base_url" translatable="false">https://nitterdroid-mailbox.privater.dev</string>
+</resources>

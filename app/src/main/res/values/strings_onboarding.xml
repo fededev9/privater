@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title">Account X</string>
+    <string name="onboarding_tagline">Sessione sul dispositivo · Web ufficiale X</string>
+    <string name="onboarding_consent_title">Raccolta sessione</string>
+    <string name="onboarding_consent_body">Per usare NitterDroid accedi o registrati su X dal browser integrato. L\'app può leggere i cookie di sessione (auth_token, ct0) solo sul dispositivo, cifrarli e usarli per le richieste come da documentazione Nitter. Per la verifica email puoi creare un alias: scegli solo un nome, senza gestire server.</string>
+    <string name="onboarding_consent_accept">Ho letto e accetto</string>
+    <string name="onboarding_mailbox_title">Email di verifica</string>
+    <string name="onboarding_mailbox_body">Scegli un nome utente: sarà la parte prima della @ nell\'alias di verifica e verrà usato come @ su X se non rilevato dall\'URL. Poi tocca «Crea alias» e usa l\'email su X per registrarti o accedere.</string>
+    <string name="onboarding_request_alias">Crea alias email</string>
+    <string name="onboarding_continue_to_x">Continua verso signup / login su X</string>
+    <string name="onboarding_mailbox_requesting">Richiesta in corso…</string>
+    <string name="onboarding_mailbox_ready">Alias pronto. Copialo nel campo email su X.</string>
+    <string name="onboarding_verify_link_received">Link di verifica ricevuto. Caricamento in WebView…</string>
+    <string name="onboarding_no_session_cookies">Cookie di sessione non trovati. Accedi a X nel WebView.</string>
+    <string name="onboarding_username_required">Inserisci lo @username (screen name) se non rilevato dall\'URL.</string>
+    <string name="onboarding_session_saved">Sessione salvata.</string>
+    <string name="onboarding_web_title">X — signup / login</string>
+    <string name="onboarding_web_hint">Accedi o registrati su X nel riquadro sotto. Se ti serve, apri «Ho un link di verifica» e incolla l\'URL. Dopo il login apri Home e tocca «Salva sessione da cookie» (o attendi il rilevamento automatico).</string>
+    <string name="onboarding_screen_name_hint">Username (senza @)</string>
+    <string name="onboarding_save_session">Salva sessione da cookie</string>
+    <string name="onboarding_manual_link_hint">Link verifica email (https://…)</string>
+    <string name="onboarding_open_manual_link">Apri link nel WebView</string>
+    <string name="onboarding_open_login_browser_tab">Apri login X nel browser (Custom Tab, meno memoria)</string>
+    <string name="onboarding_continue_browse">Continua</string>
+    <string name="onboarding_privacy_view">Informativa privacy (onboarding)</string>
+    <string name="legal_privacy_html_title">Privacy onboarding</string>
+    <string name="onboarding_read_privacy">Leggi informativa privacy</string>
+    <string name="data_safety_play_summary">Cookie di sessione X cifrate sul dispositivo. Alias email di verifica tramite servizio HTTPS dell\'app; notifiche push tramite polling in background (nessun Firebase).</string>
+    <string name="onboarding_close">Chiudi</string>
+    <string name="onboarding_vpn_title">Connessione sicura</string>
+    <string name="onboarding_vpn_body">Il traffico dell\'app passa attraverso il tunnel WireGuard (configurazione inclusa nell\'app). Android chiederà l\'autorizzazione VPN: è necessaria per proseguire.</string>
+    <string name="onboarding_vpn_button">Autorizza VPN e connetti</string>
+    <string name="onboarding_vpn_connecting">Connessione in corso…</string>
+    <string name="onboarding_verify_optional_expand">Ho un link di verifica da incollare</string>
+</resources>

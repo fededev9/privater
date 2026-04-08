@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NitterDroid</string>
+    <string name="browse_cd_open_settings">Apri impostazioni</string>
+    <string name="nav_cd_browse">Home</string>
+    <string name="nav_cd_accounts">Account</string>
+    <string name="nav_cd_settings">Impostazioni</string>
+    <string name="settings_mailbox_help">Stesso nome utente che usi su X e per l\'alias email di verifica (nome@…). Per un nuovo alias, scegli un nome diverso.</string>
+    <string name="settings_mailbox_alias_label">Alias email attuale</string>
+    <string name="settings_mailbox_status_requesting">Richiesta in corso…</string>
+    <string name="settings_mailbox_status_ready">Alias creato. Copialo e incollalo come email su X.</string>
+    <string name="settings_mailbox_create">Crea nuovo alias email</string>
+    <string name="mailbox_name_label">Nome utente (stesso su X e nell\'alias email)</string>
+    <string name="mailbox_name_hint">Solo lettere, numeri, . _ - (es. mario82)</string>
+    <string name="mailbox_name_invalid">Usa solo lettere minuscole, numeri e i caratteri . _ - (max 64).</string>
+    <string name="mailbox_name_taken">Questo nome è già in uso. Scegline un altro.</string>
+    <string name="verification_service_unavailable">Servizio alias email non disponibile. Riprova più tardi o aggiorna l\'app.</string>
+    <string name="verification_discovering_lan">Ricerca del server sulla rete locale (stesso Wi‑Fi del PC)…</string>
+    <string name="browse_web_preview_title">Anteprima timeline</string>
+    <string name="browse_web_preview_hint">Tocca «Carica» per aprire il riquadro con la pagina Nitter (browser integrato). Prima di quel tap l\'app non avvia Chromium, così l\'avvio resta veloce.</string>
+    <string name="startup_loading">Preparazione app…</string>
+    <string name="wg_embedded_missing">Manca la configurazione WireGuard incorporata nella build. Per gli sviluppatori: vedi wireguard.embedded.conf.example e README.md.</string>
+    <string name="wg_tunnel_not_up">Tunnel WireGuard non attivo. Controlla la config e riprova.</string>
+</resources>

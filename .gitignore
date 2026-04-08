@@ -1,0 +1,15 @@
+/.gradle/
+/build/
+**/build/
+/.idea/
+*.iml
+local.properties
+# WireGuard incorporato in APK (vedi wireguard.embedded.conf.example)
+wireguard.embedded.conf
+# SDK sync per composite build WireGuard (rigenerato da settings.gradle.kts)
+wireguard-android/local.properties
+.DS_Store
+captures/
+*.apk
+*.ap_
+*.dex
